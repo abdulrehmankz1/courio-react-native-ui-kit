@@ -11,6 +11,7 @@ module.exports = {
     COURIO_ROUTES: listRoutes().map((r) => r.url),
   },
   preset: 'jest-expo',
+  cacheDirectory: '<rootDir>/node_modules/.cache/jest',
   resolver: 'react-native-reanimated/jest/resolver',
   setupFilesAfterEnv: ['<rootDir>/jest.setup.ts'],
   moduleNameMapper: {
