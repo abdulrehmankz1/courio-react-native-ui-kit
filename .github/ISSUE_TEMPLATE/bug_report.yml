@@ -1,0 +1,46 @@
+name: Bug report
+description: Report something that is broken
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Include what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Open /wallet\n2. Tap ..."
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      multiple: true
+      options: [iOS, Android, Web]
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Device and OS version
+      placeholder: iPhone 16, iOS 26.1
+  - type: input
+    id: version
+    attributes:
+      label: Courio version
+      placeholder: 1.0.0
+  - type: dropdown
+    id: scheme
+    attributes:
+      label: Appearance
+      options: [Light, Dark, Both]
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
+      render: shell
