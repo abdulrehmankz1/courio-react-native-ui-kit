@@ -11,8 +11,15 @@ Send, live tracking, wallet, rider mode and business tools in one TypeScript cod
 ![Platforms](https://img.shields.io/badge/platforms-iOS_%7C_Android_%7C_Web-444)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
-<img src="docs/assets/hero-light.png" alt="Courio Home, live tracking and Wallet screens in light mode" width="100%" />
-<img src="docs/assets/hero-dark.png" alt="Courio Home, live tracking and Wallet screens in dark mode" width="100%" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-dark.png" />
+  <img src="docs/assets/hero-light.png" alt="Courio Home, live tracking and Wallet screens" width="100%" />
+</picture>
+
+[![Courio demo video: live tracking scene](docs/assets/video/courio-demo-poster.png)](docs/assets/video/courio-demo.mp4)
+
+**Watch the 49 s walkthrough** (MP4, 2.3 MB)
 
 </div>
 
@@ -20,7 +27,7 @@ Send, live tracking, wallet, rider mode and business tools in one TypeScript cod
 
 ## Screenshots
 
-Captured on an Android emulator in Expo Go (Courio preset, English, USD). Every screen has a light and a dark version in [`docs/assets/screens/`](docs/assets/screens).
+Captured on an Android emulator in Expo Go (Courio preset, English, USD).
 
 <div align="center">
 
@@ -28,43 +35,40 @@ Captured on an Android emulator in Expo Go (Courio preset, English, USD). Every 
 | :---: | :---: | :---: | :---: |
 | <img src="docs/assets/gifs/send-flow.gif" width="200" alt="Home to Send flow to order review" /> | <img src="docs/assets/gifs/live-tracking.gif" width="200" alt="Live tracking with the courier moving" /> | <img src="docs/assets/gifs/theme-switch.gif" width="200" alt="Switching Courio, Ocean, Forest and Mono" /> | <img src="docs/assets/gifs/theme-playground.gif" width="200" alt="Theme playground with live preview and contrast readout" /> |
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/presets-dark.png" />
+  <img src="docs/assets/presets-light.png" alt="Ocean, Forest and Mono presets on Home" width="100%" />
+</picture>
+
+**Four built-in presets** (Courio, Ocean, Forest, Mono) re-skin every screen at runtime.
+
 </div>
+
+<details>
+<summary><b>More screens, light and dark</b></summary>
+
+<br />
 
 | Welcome | Home | Send: review | Live tracking |
 | :---: | :---: | :---: | :---: |
-| <img src="docs/assets/screens/welcome-light.png" width="200" alt="Welcome" /> | <img src="docs/assets/screens/home-light.png" width="200" alt="Home" /> | <img src="docs/assets/screens/send-review-light.png" width="200" alt="Send review" /> | <img src="docs/assets/screens/track-live-light.png" width="200" alt="Live tracking" /> |
-| <img src="docs/assets/screens/welcome-dark.png" width="200" alt="Welcome, dark" /> | <img src="docs/assets/screens/home-dark.png" width="200" alt="Home, dark" /> | <img src="docs/assets/screens/send-review-dark.png" width="200" alt="Send review, dark" /> | <img src="docs/assets/screens/track-live-dark.png" width="200" alt="Live tracking, dark" /> |
+| <img src="docs/assets/screens/welcome-light.png" width="180" alt="Welcome" /> | <img src="docs/assets/screens/home-light.png" width="180" alt="Home" /> | <img src="docs/assets/screens/send-review-light.png" width="180" alt="Send review" /> | <img src="docs/assets/screens/track-live-light.png" width="180" alt="Live tracking" /> |
+| <img src="docs/assets/screens/welcome-dark.png" width="180" alt="Welcome, dark" /> | <img src="docs/assets/screens/home-dark.png" width="180" alt="Home, dark" /> | <img src="docs/assets/screens/send-review-dark.png" width="180" alt="Send review, dark" /> | <img src="docs/assets/screens/track-live-dark.png" width="180" alt="Live tracking, dark" /> |
 
-| Wallet | Orders | Rider home | Rider navigate |
+| Wallet | Orders | Rider home | Business dashboard |
 | :---: | :---: | :---: | :---: |
-| <img src="docs/assets/screens/wallet-light.png" width="200" alt="Wallet" /> | <img src="docs/assets/screens/orders-light.png" width="200" alt="Orders" /> | <img src="docs/assets/screens/rider-home-light.png" width="200" alt="Rider home" /> | <img src="docs/assets/screens/rider-navigate-light.png" width="200" alt="Rider navigate" /> |
-| <img src="docs/assets/screens/wallet-dark.png" width="200" alt="Wallet, dark" /> | <img src="docs/assets/screens/orders-dark.png" width="200" alt="Orders, dark" /> | <img src="docs/assets/screens/rider-home-dark.png" width="200" alt="Rider home, dark" /> | <img src="docs/assets/screens/rider-navigate-dark.png" width="200" alt="Rider navigate, dark" /> |
-
-| Business dashboard | Profile | Theme playground | Component showcase |
-| :---: | :---: | :---: | :---: |
-| <img src="docs/assets/screens/business-dashboard-light.png" width="200" alt="Business dashboard" /> | <img src="docs/assets/screens/profile-light.png" width="200" alt="Profile" /> | <img src="docs/assets/screens/theme-playground-light.png" width="200" alt="Theme playground" /> | <img src="docs/assets/screens/component-showcase-light.png" width="200" alt="Component showcase" /> |
-| <img src="docs/assets/screens/business-dashboard-dark.png" width="200" alt="Business dashboard, dark" /> | <img src="docs/assets/screens/profile-dark.png" width="200" alt="Profile, dark" /> | <img src="docs/assets/screens/theme-playground-dark.png" width="200" alt="Theme playground, dark" /> | <img src="docs/assets/screens/component-showcase-dark.png" width="200" alt="Component showcase, dark" /> |
-
-**Four built-in presets** (Courio, Ocean, Forest, Mono) re-skin every screen at runtime:
-
-<img src="docs/assets/presets-light.png" alt="Ocean, Forest and Mono presets on Home, light mode" width="100%" />
-<img src="docs/assets/presets-dark.png" alt="Ocean, Forest and Mono presets on Home, dark mode" width="100%" />
+| <img src="docs/assets/screens/wallet-light.png" width="180" alt="Wallet" /> | <img src="docs/assets/screens/orders-light.png" width="180" alt="Orders" /> | <img src="docs/assets/screens/rider-home-light.png" width="180" alt="Rider home" /> | <img src="docs/assets/screens/business-dashboard-light.png" width="180" alt="Business dashboard" /> |
+| <img src="docs/assets/screens/wallet-dark.png" width="180" alt="Wallet, dark" /> | <img src="docs/assets/screens/orders-dark.png" width="180" alt="Orders, dark" /> | <img src="docs/assets/screens/rider-home-dark.png" width="180" alt="Rider home, dark" /> | <img src="docs/assets/screens/business-dashboard-dark.png" width="180" alt="Business dashboard, dark" /> |
 
 **RTL-ready:** Arabic mirrors the layout (only the tabs, Settings and Language screens are translated).
 
 | Home (Arabic, light) | Home (Arabic, dark) | Settings (Arabic, dark) | Licences |
 | :---: | :---: | :---: | :---: |
-| <img src="docs/assets/screens/rtl-arabic-home-light.png" width="200" alt="Arabic Home, light" /> | <img src="docs/assets/screens/rtl-arabic-home-dark.png" width="200" alt="Arabic Home, dark" /> | <img src="docs/assets/screens/rtl-arabic-settings-dark.png" width="200" alt="Arabic Settings, dark" /> | <img src="docs/assets/screens/legal-licences-light.png" width="200" alt="Open-source licences" /> |
+| <img src="docs/assets/screens/rtl-arabic-home-light.png" width="180" alt="Arabic Home, light" /> | <img src="docs/assets/screens/rtl-arabic-home-dark.png" width="180" alt="Arabic Home, dark" /> | <img src="docs/assets/screens/rtl-arabic-settings-dark.png" width="180" alt="Arabic Settings, dark" /> | <img src="docs/assets/screens/legal-licences-light.png" width="180" alt="Open-source licences" /> |
 
-### Demo video
+Every screen also exists as a light and a dark PNG in [docs/assets/screens](docs/assets/screens).
 
-<div align="center">
+</details>
 
-[![Courio demo video: live tracking scene](docs/assets/video/courio-demo-poster.png)](docs/assets/video/courio-demo.mp4)
-
-Watch the 49 s walkthrough (MP4, 2.3 MB)
-
-</div>
 
 ## Why Courio
 

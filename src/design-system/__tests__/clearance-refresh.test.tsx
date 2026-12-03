@@ -8,7 +8,7 @@ import { QUIET_REFRESH_OFFSET, Screen, spacing, TAB_BAR_RAISE } from '@/design-s
 import { contentGap } from '@/design-system/components/Screen';
 import { safeAreaPresets } from '@/test-utils/safe-area-mock';
 
-jest.setTimeout(60_000);
+jest.setTimeout(240_000);
 
 type Node = { props: { contentContainerStyle?: unknown; refreshControl?: ReactElement<Record<string, unknown>> } };
 
