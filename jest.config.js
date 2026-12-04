@@ -13,6 +13,8 @@ module.exports = {
   preset: 'jest-expo',
   cacheDirectory: '<rootDir>/node_modules/.cache/jest',
   resolver: 'react-native-reanimated/jest/resolver',
+  // RN's StatusBar clears a leftover fake immediate with the real clearImmediate, which corrupts Node's immediate counter and spins the loop.
+  fakeTimers: { doNotFake: ['setImmediate', 'clearImmediate'] },
   setupFilesAfterEnv: ['<rootDir>/jest.setup.ts'],
   moduleNameMapper: {
     '^lucide-react-native$': '<rootDir>/node_modules/lucide-react-native/dist/cjs/lucide-react-native.js',

@@ -1,6 +1,6 @@
 # Architecture and conventions
 
-Binding rules for every screen and composite. Extend a primitive instead of forking it locally. Folder overview: [README](../README.md#make-it-yours); theming: [THEMING.md](THEMING.md).
+Binding rules for every screen and composite. Extend a primitive instead of forking it locally. Folder overview: [README](../README.md#customise-in-1-minute); theming: [THEMING.md](THEMING.md).
 
 ## 1. Customise in 1 minute (theme-based kit)
 

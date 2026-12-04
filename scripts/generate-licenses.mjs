@@ -76,6 +76,8 @@ export function collectLicenses(root = ROOT) {
     if (!fs.existsSync(path.join(dir, 'package.json'))) continue;
     const pkg = readJson(path.join(dir, 'package.json'));
     if (!pkg.name || !pkg.version || seen.has(`${pkg.name}@${pkg.version}`)) continue;
+    // Platform-specific binaries (os/cpu) differ per host; skipping them keeps the output identical on every OS.
+    if (pkg.os || pkg.cpu) continue;
     const raw = licenseFileOf(dir);
     const split = raw ? splitLicenseText(raw) : { copyright: null, body: '' };
     const bodyId = split.body ? bodyKey(split.body) : null;

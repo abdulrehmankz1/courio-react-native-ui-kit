@@ -65,7 +65,7 @@ Captured on an Android emulator in Expo Go (Courio preset, English, USD).
 | :---: | :---: | :---: | :---: |
 | <img src="docs/assets/screens/rtl-arabic-home-light.png" width="180" alt="Arabic Home, light" /> | <img src="docs/assets/screens/rtl-arabic-home-dark.png" width="180" alt="Arabic Home, dark" /> | <img src="docs/assets/screens/rtl-arabic-settings-dark.png" width="180" alt="Arabic Settings, dark" /> | <img src="docs/assets/screens/legal-licences-light.png" width="180" alt="Open-source licences" /> |
 
-Every screen also exists as a light and a dark PNG in [docs/assets/screens](docs/assets/screens).
+More light and dark captures are in [docs/assets/screens](docs/assets/screens).
 
 </details>
 

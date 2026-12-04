@@ -1,6 +1,6 @@
 # Demo notes
 
-Setup is in the [README](../README.md#quick-start). This page lists what is fake and what to replace.
+Setup is in the [README](../README.md#quickstart). This page lists what is fake and what to replace.
 
 ## Demo credentials
 

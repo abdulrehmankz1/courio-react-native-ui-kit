@@ -5,7 +5,7 @@ import { BottomSheet, Button, Screen, spacing, TAB_BAR_RAISE, useScreenInsets } 
 import { act, renderWithProviders, safeAreaPresets } from '@/test-utils';
 import { renderRoute, renderScreen, resetAppState, screen } from '@/test-utils/router';
 
-jest.setTimeout(240_000);
+jest.setTimeout(60_000);
 
 type Node = { props: { style?: unknown; contentContainerStyle?: unknown }; parent: Node | null };
 
