@@ -1,0 +1,49 @@
+name: Dependabot licences
+
+on:
+  pull_request:
+
+concurrency:
+  group: dependabot-licences-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  regenerate:
+    if: github.event.pull_request.user.login == 'dependabot[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      BRANCH: ${{ github.head_ref }}
+      LICENCES: src/features/legal/content/licenses.generated.json
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.head_ref }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: npm
+      # Install scripts stay off because this job can write to the repository.
+      - run: npm ci --ignore-scripts
+      - run: npm run licenses
+      - name: Commit and re-run CI
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- "$LICENCES"; then
+            echo "Licences are up to date"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # "[dependabot skip]" lets Dependabot keep rebasing the branch over this commit.
+          git commit -m "chore: regenerate licences" -m "[dependabot skip]" -- "$LICENCES"
+          gh auth setup-git
+          git push origin "HEAD:refs/heads/$BRANCH"
+          # Pushes made with GITHUB_TOKEN don't start workflows, so start CI for the new commit.
+          gh workflow run ci.yml --ref "$BRANCH"
